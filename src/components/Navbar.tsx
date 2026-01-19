@@ -34,8 +34,12 @@ export default function Navbar() {
             )}
         >
             <div className="max-w-7xl mx-auto px-4 md:px-8 flex justify-between items-center">
-                <a href="#" className="text-xl font-bold bg-gradient-to-r from-cyan-400 to-blue-600 bg-clip-text text-transparent">
-                    {resume.personalInfo.name.split(" ")[0]}
+                <a href="#" className="flex items-center">
+                    <img
+                        src="/images/shubhadipchand.svg"
+                        alt="Shubhadip Chand"
+                        className="h-10 w-auto"
+                    />
                 </a>
 
                 {/* Desktop Nav */}
